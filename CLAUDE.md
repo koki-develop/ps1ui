@@ -9,7 +9,7 @@
 
 - The root `package.json` only has `dev` (→ `@ps1ui/site` dev server) and `storybook` (→ `@ps1ui/core` Storybook) as convenience proxies. All other per-package commands live in each package — see `packages/<name>/CLAUDE.md`.
 - Adding a component to `@ps1ui/core` also requires a docs page in `@ps1ui/site` — the `new-component` skill (`packages/core/.claude/skills/`) has the full checklist.
-- `pnpm-workspace.yaml` sets `minimumReleaseAge: 10080` (7 days). Newly-published versions of dependencies won't install for a week. If a fresh install fails with a minimum-release-age error, add the offending package to `minimumReleaseAgeExclude` (follow the existing pattern) — don't lower the global threshold.
+- `pnpm-workspace.yaml` sets `minimumReleaseAge: 10080` (7 days). Newly-published versions of dependencies won't install for a week. If a fresh install fails with a minimum-release-age error, add the offending `name@version` entries to a `minimumReleaseAgeExclude` list in `pnpm-workspace.yaml` with a `# TODO: Remove all at <date>` comment one week out, and delete the list once that date passes — don't lower the global threshold.
 - **GitHub Pages first-time setup**: `Settings > Pages > Source` must be switched to **GitHub Actions** before the first deploy — this is a repo config that can't be flipped from code.
 
 ## Commit convention
