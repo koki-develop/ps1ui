@@ -10,4 +10,4 @@ allowBuilds:
 overrides:
   # glob 14.0.6 fixes a vulnerability but is outside this plugin's glob range (^13).
   # Remove once the plugin accepts a patched glob.
-  "@joshwooding/vite-plugin-react-docgen-typescript>glob": 14.0.6
+  "@joshwooding/vite-plugin-react-docgen-typescript>glob": 14.0.9
